@@ -1,0 +1,10 @@
+{
+  "appointment": "حجز موعد",
+  "doctor": "الطبيب",
+  "date": "التاريخ",
+  "start_time": "وقت البدء",
+  "end_time": "وقت الانتهاء",
+  "notes": "ملاحظات",
+  "book": "حجز",
+  "my_appointments": "مواعيدي"
+}
